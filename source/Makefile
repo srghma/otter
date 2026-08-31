@@ -83,7 +83,7 @@ CFLAGS = -O $(DFLAGS)
 #
 #############################################################################
 
-OBJECTS = av.o io.o share.o fpa.o clocks.o unify.o demod.o weight.o\
+OBJECTS = main.o lean_shim.o av.o io.o share.o fpa.o clocks.o unify.o demod.o weight.o\
 	imd.o is.o clause.o options.o resolve.o index.o paramod.o\
 	formula.o process.o misc.o lrpo.o linkur.o linkhyp.o foreign.o\
 	geometry.o hot.o nonport.o check.o hints.o hints2.o attrib.o\
