@@ -17,7 +17,7 @@
 #define IN_MAIN  /* so that global vars in header.h will not be external */
 #include "header.h"
 
-/**/ int main(int argc, char **argv)
+/**/ int otter_main(int argc, char **argv)
 {
   struct clause *giv_cl;
   int errors, status, level, first_of_next_level;
